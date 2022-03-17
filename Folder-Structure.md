@@ -1,5 +1,5 @@
 
-## Overview
+# Overview
 
 ![Project root folder](assets/folders/root.png)
 
@@ -18,9 +18,9 @@ Only the top 2 directory levels are shown here.  Subsequent diagrams will addres
     ├── settings.gradle
     └── lombok.config
 
-## Source
+## Source (App or Library)
 
-![source folder](assets/folders/src.png)
+![source folder](assets/folders/main.png)
 
 This is a detailed view of the source directory.  A test directory is very similar, only it has fewer resources.
 
@@ -49,7 +49,12 @@ This is a detailed view of the source directory.  A test directory is very simil
             |   └── db.changelog-master.yml
             └── application.yml
 
+## Application
+
+![Application source folder](assets/folders/main.png)
 ## Unit tests
+
+![Unit test folder](assets/folders/test.png)
 
 Files in the test directory tree will mostly duplicate those from the `src` directory, only the filenames will include **Test**
 
@@ -74,6 +79,7 @@ Files in the test directory tree will mostly duplicate those from the `src` dire
 
 ## Function Tests (BDD)
 
+![Karate BDD test folder](assets/folders/bdd-karate.png)
     src
     └── bdd
         ├── features
