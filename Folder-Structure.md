@@ -10,6 +10,11 @@ Only the top 2 directory levels are shown here.  Subsequent diagrams will addres
     |   ├── src
     |   |   └── .......
     |   └── build.gradle
+    ├── config
+    |   ├── checkstyle
+    |   |   └── checkstyle.xml
+    |   └── pmd
+    |       └── pmd.xml
     ├── lib
     |   ├── src
     |   |   └── .......
@@ -22,7 +27,31 @@ Only the top 2 directory levels are shown here.  Subsequent diagrams will addres
 
 ![source folder](assets/folders/code.png)
 
-This is a detailed view of the source directory.  A test directory is very similar, only it has fewer resources.
+    app (or lib)
+    └── src
+        ├── main
+        |   ├── java
+        |   |   └── (package)
+        |   └── resources
+        |       └── application.yml
+        ├── test
+        |   ├── java
+        |   |   └── (package)
+        |   └── resources
+        |       └── application.yml
+        └── bdd
+            ├── features
+            |   └── (package)
+            ├── java
+            |   └── (package)
+            └── resources
+                └── karate-config.js
+
+## Application
+
+![Application source folder](assets/folders/main.png)
+
+This is a detailed view of the source directory.  A library directory is very similar, only it will likely have fewer resources.
 
     src
     └── main
@@ -45,13 +74,10 @@ This is a detailed view of the source directory.  A test directory is very simil
             |   ├── changelog
             |   |   └── 000000001-InitialLoad
             |   |       ├── db.changelog-master.yml
-            |   |       └── 000000001-Create-AppThrottle.yaml
+            |   |       └── 000000001-Create-Entity.yaml
             |   └── db.changelog-master.yml
             └── application.yml
 
-## Application
-
-![Application source folder](assets/folders/main.png)
 ## Unit tests
 
 ![Unit test folder](assets/folders/test.png)
@@ -59,7 +85,7 @@ This is a detailed view of the source directory.  A test directory is very simil
 Files in the test directory tree will mostly duplicate those from the `src` directory, only the filenames will include **Test**
 
     src
-    └── main
+    └── test
         ├── java
         |   └── (package)
         |       ├── config
@@ -80,6 +106,7 @@ Files in the test directory tree will mostly duplicate those from the `src` dire
 ## Function Tests (BDD)
 
 ![Karate BDD test folder](assets/folders/bdd-karate.png)
+
     src
     └── bdd
         ├── features
