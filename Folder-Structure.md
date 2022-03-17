@@ -20,7 +20,7 @@ Only the top 2 directory levels are shown here.  Subsequent diagrams will addres
 
 ## Source (App or Library)
 
-![source folder](assets/folders/main.png)
+![source folder](assets/folders/code.png)
 
 This is a detailed view of the source directory.  A test directory is very similar, only it has fewer resources.
 
