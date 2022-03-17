@@ -1,6 +1,8 @@
 
 ## Overview
 
+![Project root folder](assets/folders/root.png)
+
 Only the top 2 directory levels are shown here.  Subsequent diagrams will address the lower levels.
 
     Project Root
@@ -17,6 +19,8 @@ Only the top 2 directory levels are shown here.  Subsequent diagrams will addres
     └── lombok.config
 
 ## Source
+
+![source folder](assets/folders/src.png)
 
 This is a detailed view of the source directory.  A test directory is very similar, only it has fewer resources.
 
