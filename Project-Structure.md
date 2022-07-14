@@ -36,13 +36,20 @@ Only the top 2 directory levels are shown here.  Subsequent sections will addres
 
 Java projects include `src` and `test` directories as standard.  No need to elaborate on these.
 
-Behavior Driven Development (BDD) tests are located in the `bdd` directory.  These tests are specified in [Gherkin style][gherkin] `.feature` files.
+Behavior Driven Development (BDD) and REST functional tests are located in the `bdd` and `functional` directories respectively.  These tests are specified in [Gherkin style][gherkin] `.feature` files.
 
 
 ![source folder](assets/folders/code.png)
 
-    app (or lib)
+    <project root>
     └── src
+        ├── functional
+        |   ├── features
+        |   |   └── (package)
+        |   ├── java
+        |   |   └── (package)
+        |   └── resources
+        |       └── karate-config.js
         ├── main
         |   ├── java
         |   |   └── (package)
@@ -59,7 +66,7 @@ Behavior Driven Development (BDD) tests are located in the `bdd` directory.  The
             ├── java
             |   └── (package)
             └── resources
-                └── karate-config.js
+                └── .....
 
 ## Application
 
@@ -101,9 +108,9 @@ Within the resources directory there is an optional `db` directory which will co
   - Overall configuration classes / properties
   - Definitions of partner service attributes
 - **controller**
-  - May contain one or more contoller implementation classes
+  - May contain one or more controller implementation classes
   - **model**
-    - Implemetation of API request/response classes (Swagger)
+    - Implementation of API request/response classes (Swagger)
 - **model**
   - Domain Object Model of this service
 - **persistence**
@@ -143,14 +150,14 @@ Files in the test directory tree will mostly duplicate those from the `src` dire
 
 One or more tools may be used to provide for BDD test suites.  Each tool has its use and is up to the authors of the component as to which one(s) to use.
 
-### Karate BDD
+### Karate BDD for functional tests
 
 A basic set of tests are implemented using [Karate BDD][karatebdd].  These tests serve as examples of how to verify ***health*** endpoints needed for integration with Kubernets / OpenShift orchestration platforms.  These endpoints are implemented using `Actuator` based health groups.
 
 ![Karate BDD test folder](assets/folders/bdd-karate.png)
 
     src
-    └── bdd
+    └── functional
         ├── features
         |   └── (package) (com.example.somefeature)
         |       ├── Endpoint.feature
@@ -170,7 +177,7 @@ Key files
 
 `KarateRunnerBDD.java` will execute all the feature files located in the same or descendent folders.  Keep this in mind when organizing feature files.  Feature tests should be organized in a meaningful fashion.  Placing all tests in a single feature file, or all feature files in a single directory should be avoided.
 
-### Cucumber
+### Cucumber for component BDD tests
 
 Add basic content for [Cucumber][cucumber], [RestAssured][restassured] and [Selenium][selenium].
 
